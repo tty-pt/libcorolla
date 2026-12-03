@@ -1,0 +1,9 @@
+*.o
+*.d
+*.a
+*.so
+/bin/
+/lib/
+/man/
+objects-set.mk
+tests/test_corolla

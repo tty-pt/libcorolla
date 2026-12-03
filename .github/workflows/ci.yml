@@ -1,0 +1,27 @@
+name: ci
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+jobs:
+  build:
+    uses: tty-pt/ci/.github/workflows/all-in-one.yml@main
+    with:
+      name: libcorolla
+      run_tests: true
+      publish_to: "deb,apk,rpm,pacman,brew,openbsd,winget,android-lib,ios-lib"
+      deps: "libstele,libchaff"
+      deps_deb: "libstele,libchaff,libxxhash-dev"
+      deps_apk: "libstele,libchaff,xxhash-dev"
+      deps_rpm: "libstele,libchaff,xxhash-devel"
+      deps_pacman: "libstele,libchaff,xxhash"
+      deps_brew: "libstele,libchaff,xxhash"
+      deps_openbsd: "libstele,libchaff,xxhash"
+      deps_winget: "mingw-w64-x86_64-xxhash"
+      deps_winget_tty: "libstele,libchaff"
+      deps_android: "libstele,libchaff,xxhash"
+      deps_ios: "libstele,libchaff,xxhash"
+    secrets: inherit
