@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.png" alt="libcorolla logo" width="220" />
+</p>
+
 # libcorolla
 
 Generic parametric 2-manifold surface embedding, exact analytical ray-surface intersection & self-occlusion, 3D Keplerian orbital mechanics, and climate insolation library in pure C (`<ttypt/corolla.h>`).
